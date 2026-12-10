@@ -37,6 +37,17 @@ brew trust --cask olujicz/tap/omnikeys   # Homebrew 7 and later
 brew install --cask olujicz/tap/omnikeys
 ```
 
+## mullion-helper
+
+Also in this tap: [mullion-helper](https://github.com/olujicz/omniwm-mullion/tree/main/helper), the optional companion binary for the [Mullion](https://github.com/olujicz/omniwm-mullion) OmniWM style. It adds shortcut hints on Hyper hold and, with libimobiledevice, iPhone, iPad and Apple Watch batteries. Requires macOS 15 or later on Apple silicon.
+
+```sh
+brew trust --formula olujicz/tap/mullion-helper   # Homebrew 7 and later
+brew install olujicz/tap/mullion-helper libimobiledevice
+```
+
+To update it after a `helper-v*` release, set `url` and `sha256` in `Formula/mullion-helper.rb` from the release's `.sha256` file.
+
 ## Maintaining the cask
 
 After publishing an app release, package its signed app with its notarization ticket in a ZIP named `StormTunnel-VERSION-BUILD.zip`. Upload it to `updates.storm-tunnel.app` before updating the cask. Update `version` and `sha256` in `Casks/storm-tunnel.rb`. The version includes the marketing version and build number, matching the Sparkle appcast. Verify the public ZIP, cask metadata, livecheck, and installation before publishing a tap update. Keep the website's download instructions aligned.
