@@ -7,9 +7,8 @@ class MullionHelper < Formula
   license "GPL-2.0-only"
 
   livecheck do
-    url :url
-    regex(/^helper-v?(\d+(?:\.\d+)+)$/i)
-    strategy :github_releases
+    url "https://github.com/olujicz/omniwm-mullion.git"
+    regex(/^helper-v(\d+(?:\.\d+)+)$/i)
   end
 
   depends_on arch: :arm64
