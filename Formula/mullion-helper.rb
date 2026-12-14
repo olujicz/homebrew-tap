@@ -1,9 +1,9 @@
 class MullionHelper < Formula
   desc "Optional companion binary for the Mullion OmniWM style"
   homepage "https://github.com/olujicz/omniwm-mullion/tree/main/helper"
-  url "https://github.com/olujicz/omniwm-mullion/releases/download/helper-v0.1.2/mullion-helper-0.1.2-arm64.tar.gz"
-  version "0.1.2"
-  sha256 "4d535ff8627a3ab920ef08753688f1c2712ea20efd1fb85017ebd60485e9c9a8"
+  url "https://github.com/olujicz/omniwm-mullion/releases/download/helper-v0.1.3/mullion-helper-0.1.3-arm64.tar.gz"
+  version "0.1.3"
+  sha256 "931182b65ededaf1160533a539d3afd2853dce4ea2da8dcf9cb32957a2ae6fd0"
   license "GPL-2.0-only"
 
   livecheck do
@@ -27,7 +27,7 @@ class MullionHelper < Formula
   end
 
   test do
-    assert_match '"version":"0.1.2"', shell_output("#{bin}/mullion-helper capabilities")
-    assert_equal "0.1.2", shell_output("#{bin}/mullion-helper-idevices --version").strip
+    assert_match '"version":"0.1.3"', shell_output("#{bin}/mullion-helper capabilities")
+    assert_equal "0.1.3", shell_output("#{bin}/mullion-helper-idevices --version").strip
   end
 end
