@@ -12,6 +12,7 @@ class MullionHelper < Formula
   end
 
   depends_on arch: :arm64
+  depends_on "libimobiledevice"
   depends_on macos: :sequoia
 
   def install
@@ -20,8 +21,6 @@ class MullionHelper < Formula
 
   def caveats
     <<~EOS
-      iPhone, iPad and Apple Watch batteries also need libimobiledevice:
-        brew install libimobiledevice
       Shortcut hints on Hyper hold use OmniWM's Input Monitoring permission.
     EOS
   end
