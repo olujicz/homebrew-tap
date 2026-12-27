@@ -26,7 +26,7 @@ class MullionHelper < Formula
   end
 
   test do
-    assert_match '"version":"0.1.6"', shell_output("#{bin}/mullion-helper capabilities")
-    assert_equal "0.1.6", shell_output("#{bin}/mullion-helper-idevices --version").strip
+    assert_match "\"version\":\"#{version}\"", shell_output("#{bin}/mullion-helper capabilities")
+    assert_equal version.to_s, shell_output("#{bin}/mullion-helper-idevices --version").strip
   end
 end
