@@ -1,9 +1,9 @@
 class MullionHelper < Formula
   desc "Optional companion binary for the Mullion OmniWM style"
   homepage "https://github.com/olujicz/omniwm-mullion/tree/main/helper"
-  url "https://github.com/olujicz/omniwm-mullion/releases/download/helper-v0.1.7/mullion-helper-0.1.7-arm64.tar.gz"
-  version "0.1.7"
-  sha256 "5c8deff961190b7dc2195c6007cfb646d130782053e51a5423e2b7b9494b1325"
+  url "https://github.com/olujicz/omniwm-mullion/releases/download/helper-v0.2.0/mullion-helper-0.2.0-arm64.tar.gz"
+  version "0.2.0"
+  sha256 "f3846364d45ff2a1c5fed83822ace05405f30922e526d7e2e832fac43de7345c"
   license "GPL-2.0-only"
 
   livecheck do
