@@ -48,6 +48,17 @@ brew install olujicz/tap/mullion-helper libimobiledevice
 
 To update it after a `helper-v*` release, set `url` and `sha256` in `Formula/mullion-helper.rb` from the release's `.sha256` file.
 
+## MacMix
+
+Also in this tap: [MacMix](https://github.com/olujicz/macmix), a terminal audio mixer for macOS in the style of alsamixer. Requires macOS 15 or later on Apple silicon.
+
+```sh
+brew trust --formula olujicz/tap/macmix   # Homebrew 7 and later
+brew install olujicz/tap/macmix
+```
+
+To update it after a release, set `url` and `sha256` in `Formula/macmix.rb` from the release's `.sha256` file.
+
 ## Maintaining the cask
 
 After publishing an app release, package its signed app with its notarization ticket in a ZIP named `StormTunnel-VERSION-BUILD.zip`. Upload it to `updates.storm-tunnel.app` before updating the cask. Update `version` and `sha256` in `Casks/storm-tunnel.rb`. The version includes the marketing version and build number, matching the Sparkle appcast. Verify the public ZIP, cask metadata, livecheck, and installation before publishing a tap update. Keep the website's download instructions aligned.
