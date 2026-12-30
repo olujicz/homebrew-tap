@@ -28,15 +28,6 @@ The cask has no data-removal hooks. Normal uninstall leaves saved settings and K
 
 Report packaging problems in this repository's issues. For app help, see [Storm Tunnel support](https://storm-tunnel.app/contact/).
 
-## OmniKeys
-
-Also in this tap: [OmniKeys](https://github.com/olujicz/omnikeys), a floating cheat sheet for your OmniWM keyboard shortcuts. Requires macOS 14 or later.
-
-```sh
-brew trust --cask olujicz/tap/omnikeys   # Homebrew 7 and later
-brew install --cask olujicz/tap/omnikeys
-```
-
 ## mullion-helper
 
 Also in this tap: [mullion-helper](https://github.com/olujicz/omniwm-mullion/tree/main/helper), the optional companion binary for the [Mullion](https://github.com/olujicz/omniwm-mullion) OmniWM style. It adds shortcut hints on Hyper hold and, with libimobiledevice, iPhone, iPad and Apple Watch batteries. Requires macOS 15 or later on Apple silicon.
